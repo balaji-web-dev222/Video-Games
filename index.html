@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greatest PC Story Games</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <h1>Greatest Story Games</h1>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search games...">
+            </div>
+        </div>
+    </header>
+
+    <main class="container py-4">
+        <div id="noResults" class="hidden text-center py-4">
+            <p>No games found matching your search.</p>
+        </div>
+        <div class="game-grid" id="gamesGrid">
+            <!-- Game cards injected here -->
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2026 My favourite games</p>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
